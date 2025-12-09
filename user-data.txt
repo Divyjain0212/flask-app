@@ -1,9 +1,10 @@
 !/bin/bash
 sudo apt update -y
 sudo apt install python3 -y
+sudo apt install python3-pip -y
 cd /home/ubuntu
 git clone https://github.com/Divyjain0212/flask-app.git
 cd flask-app
 
-pip install -r requirements.txt
+sudo apt install python3-flask -y
 python3 app.py
